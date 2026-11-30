@@ -15,6 +15,7 @@
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
 <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP" />
 <img src="https://img.shields.io/badge/GenAI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="GenAI" />
+<a href="https://www.linkedin.com/in/whomayankagarwal/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 </div>
 
@@ -98,6 +99,8 @@ Containerized services on **AWS and GCP**, shipped through CI/CD with Docker and
 <div align="center">
 
 **Open to conversations about backend architecture, GenAI integration and developer tooling.**
+
+<a href="https://www.linkedin.com/in/whomayankagarwal/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=m-scudder&style=flat-square&color=58A6FF&label=Profile+views" alt="Profile views" />
 
