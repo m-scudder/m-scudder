@@ -34,7 +34,7 @@ Distributed systems and microservices in **Java, Spring Boot, Python and Node.js
 <td width="33%" valign="top">
 
 ### 🤖 AI in production
-I take LLMs past the demo — **Gemini-powered pipelines**, summarization systems and Slack bots that real teams rely on every day.
+I take LLMs past the demo — **MCP servers**, agent tooling and AI integrations that connect models to real data and workflows.
 
 </td>
 <td width="33%" valign="top">
@@ -46,13 +46,29 @@ Containerized services on **AWS and GCP**, shipped through CI/CD with Docker and
 </tr>
 </table>
 
-## 🚀 Recent highlights
+## 🔨 Currently building
 
-- 🧠 **AI pitch-deck analysis** — built Slack bots and LLM summarization systems that analyse pitch decks automatically.
-- 🎞️ **Multimodal content pipelines** — designed processing pipelines for mixed content types using **Google Gemini + Supabase**.
-- ⚡ **Java microservice modernization** — upgraded services for lower latency and better scalability.
-- 📱 **Platform stability** — upgraded mobile and backend ecosystems for stability and performance.
-- 🧑‍🤝‍🧑 **Technical leadership** — lead backend-focused squads and drive tech roadmap execution.
+<table>
+<tr>
+<td valign="top">
+
+### 🗝️ Accivelle
+**Your knowledge, summoned.** A privacy-conscious cloud bridge that lets AI assistants read and write an Obsidian vault from anywhere — phone or desktop — through a remote **MCP** endpoint.
+
+- Serverless **Cloudflare Worker** with a private **R2** bucket as the note store
+- MCP tools to list, search, read, create and update Markdown notes
+- Safe by design: bearer auth, vault-relative path validation, create-only writes and version-checked updates, no delete or move
+- Tested with **Vitest**; written in **TypeScript**
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+<img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white" alt="MCP" />
+<img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian" />
+<img src="https://img.shields.io/badge/status-in_development-yellow?style=flat-square" alt="Status: in development" />
+
+</td>
+</tr>
+</table>
 
 ## 🛠️ Tech stack
 
@@ -60,11 +76,11 @@ Containerized services on **AWS and GCP**, shipped through CI/CD with Docker and
 
 **Languages & frameworks**
 
-<img src="https://skillicons.dev/icons?i=java,spring,python,flask,fastapi,nodejs" alt="Java, Spring, Python, Flask, FastAPI, Node.js" />
+<img src="https://skillicons.dev/icons?i=java,spring,python,flask,fastapi,nodejs,ts" alt="Java, Spring, Python, Flask, FastAPI, Node.js, TypeScript" />
 
 **Cloud & DevOps**
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,githubactions" alt="AWS, GCP, Docker, Kubernetes, GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,docker,kubernetes,githubactions" alt="AWS, GCP, Cloudflare, Docker, Kubernetes, GitHub Actions" />
 
 **Data & messaging**
 
